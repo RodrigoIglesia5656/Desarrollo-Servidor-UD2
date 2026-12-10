@@ -1,6 +1,7 @@
-package edu.biblioteca.services;
+package com.biblioteca.services;
 
-import edu.biblioteca.model.Libro;
+
+import com.biblioteca.model.Libro;
 import org.springframework.stereotype.Service;
 import java.util.ArrayList;
 import java.util.List;
@@ -20,6 +21,7 @@ public class LibroService {
 
     // Obtener todos los libros
     public List<Libro> obtenerTodos() {
+
         return new ArrayList<>(libros);
     }
 

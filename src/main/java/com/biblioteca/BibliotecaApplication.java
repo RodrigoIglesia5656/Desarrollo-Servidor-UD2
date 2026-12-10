@@ -1,4 +1,5 @@
-package edu.biblioteca;
+package com.biblioteca;
+
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;

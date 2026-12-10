@@ -1,8 +1,7 @@
-package edu.biblioteca.controller;
+package com.biblioteca.controller;
 
-import edu.biblioteca.model.Libro;
-import edu.biblioteca.services.LibroService;
-import edu.biblioteca.model.Libro;
+import com.biblioteca.model.Libro;
+import com.biblioteca.services.LibroService;
 import org.springframework.stereotype.Controller;
 import org.springframework.ui.Model;
 import org.springframework.web.bind.annotation.GetMapping;
