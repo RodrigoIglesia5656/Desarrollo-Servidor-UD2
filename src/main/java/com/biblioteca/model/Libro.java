@@ -1,5 +1,10 @@
 package com.biblioteca.model;
-
+import lombok.AllArgsConstructor;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+@Data                // genera getters, setters, toString, equals y hashCode
+@NoArgsConstructor   // genera el constructor vacío
+@AllArgsConstructor  // genera el constructor con todos los campos
 public class Libro {
     private Long id;
     private String titulo;
@@ -7,11 +12,8 @@ public class Libro {
     private String isbn;
     private boolean disponible;
 
-    // Constructor vacío
-    public Libro() {}
-
     // Constructor completo
-    public Libro(Long id, String titulo, String autor, String isbn, boolean disponible) {
+   /* public Libro(Long id, String titulo, String autor, String isbn, boolean disponible) {
         this.id = id;
         this.titulo = titulo;
         this.autor = autor;
@@ -33,5 +35,5 @@ public class Libro {
     public void setIsbn(String isbn) { this.isbn = isbn; }
 
     public boolean isDisponible() { return disponible; }
-    public void setDisponible(boolean disponible) { this.disponible = disponible; }
+    public void setDisponible(boolean disponible) { this.disponible = disponible; }*/
 }
